@@ -19,18 +19,18 @@ This will copy all the files from the forked repository to the folder you ran th
 
 ## 3. Install Dependencies
  Next we need to install the libraries and packages that this project depends on. We start by running:
-npm install
+`npm install`
 
 This will install the node modules that this project needs. After that is finished installing, we will run the command:
-npm install expo-cli --global
+`npm install expo-cli --global`
 This will install the Expo CLI needed for mobile development. 
 
 ## 4. Create a Branch
 Next we need to create a git branch to make our changes to. It’s always good practice to make changes on branches and then merge them into master when they are ready. To create a branch, we use the command:
-git checkout -b branch-name
+`git checkout -b branch-name`
 
 where branch-name can be whatever you want to name the branch. Try to make the branch name related to the issue or feature you are working on. This command will create that branch and switch your workspace to that branch. You can always check what branch you are with the command:
-git branch
+`git branch`
 * branch-name
   master
 
@@ -38,31 +38,31 @@ git branch is the command, and it’ll output a list of branches like so, with t
 
 ## 5. Testing on Web
 To see live changes we make in our code on the web, we need to run the command:
-npx next dev
+`npx next dev`
 
 which will run Next.js on our browser at the address http://localhost:3000. Now when we save in our editor, the browser should refresh with the new changes. Use this to test your web changes on desktop and mobile sized devices.
 
 ## 6. Testing on Mobile
 To test on our mobile devices we need to run Expo with the command:
-expo start
+`expo start`
 
 which will start and open Expo in our browser. To use your own mobile device, install the Expo Go App from your respective app store and choose one of the various ways to connect your device. For instance, I use an Android device and connect it to my PC with a USB cable and use the “Local” connection on Expo Dev Tools that opened in the browser and then “Run on Android device/emulator”. Make sure your changes don’t stop functionality of the mobile app.
 
 ## 7. Commit Changes
 You can see what files you have changed with the command:
-git status
+`git status`
 
 which will show you all files you have edited and saved. When you are ready to finalize and add your changes to the branch, you will run the command:
-git add .
+`git add .`
 
 which will add all the files you edited to the stage, ready to be committed. To commit a file, you will run the command:
-git commit -m "Talk about changes made here"
+`git commit -m "Talk about changes made here"`
 
 which will add the changes to the branch. You can add whatever message you want in between the quotes, but try to be short and concise with these commit messages.
 
 ## 8. Push Changes to Fork
 Now that you’ve committed your changes, you can push them to your forked repository. To do that, we run the command:
-git push origin branch-name
+`git push origin branch-name`
 
 where branch-name is what you named your branch. This will push your changes from your branch to your master branch in the forked repository.
 
@@ -75,15 +75,15 @@ Click that button to compare your changes before making a pull request. It will 
 
 ## 10. Keeping Fork Up To Date
 You may notice that your forked repository falls behind the original greenbook-app. On your forked repository, you might notice a message at the top like, “This branch is 19 commits behind spicygreenbook:master.” To keep your fork up to date, we need to head back to our local repository on our machine. Open your terminal and run the command:
-git remote add upstream https://github.com/spicygreenbook/greenbook-app.git
+`git remote add upstream https://github.com/spicygreenbook/greenbook-app.git`
 
 which will add another remote where we can pull changes directly from the original greenbook-app repository. If you’re wondering where I got the link from, it’s the same green “Code” button from Step 2 except for the original repository and not our fork. Now, to pull changes from the greenbook-app repository master branch, we have to make sure we are on our master branch. To do that, we run the command:
-git checkout master
+`git checkout master`
 
 which will switch us to the master branch. And then to pull changes we run the command:
-git pull upstream master
+`git pull upstream master`
 
 which will pull changes from the greenbook-app master branch and merge them with our master branch. Now that we have the updated changes on our local repository, we can push them to our forked branch using the same command from Step 8:
-git push origin master
+`git push origin master`
 
 where we are pushing the master branch this time. Now if we head back to our forked repository on GitHub, we can see that the master branch is now even and up to date. Make sure your repository is up to date when you decide to make future contributions.
