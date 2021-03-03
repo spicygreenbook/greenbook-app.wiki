@@ -1,3 +1,6 @@
+A special thank you to [Christian Garza](https://github.com/C-Garza) for putting this document together as well as the video.
+[Available as a video here](https://youtu.be/WA54qPafeRU)
+
 This document will teach you how to contribute to the greenbook-app repository on GitHub. You will need to have git installed on your computer, which can be installed from this link here:
 https://git-scm.com/downloads
 
